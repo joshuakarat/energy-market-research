@@ -2,11 +2,6 @@
 
 Physical-market signal research for European natural gas and power markets.
 
-![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
-![Tests](https://img.shields.io/badge/tests-pytest-brightgreen)
-![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
-![Dashboard](https://img.shields.io/badge/dashboard-Streamlit-ff4b4b)
-
 This project tests whether physical commodity data, such as gas storage, LNG send-out,
 weather demand, and renewable generation surprises, contains information about future
 European TTF price direction and market fragility.
