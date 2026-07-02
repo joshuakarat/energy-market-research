@@ -431,27 +431,6 @@ configured.
 
 ---
 
-## CV-Ready Summary
-
-```text
-European Energy Signal System | Python, pandas, statsmodels, Streamlit
-
-Built a reproducible commodity-market research platform testing whether physical
-European gas-market fundamentals lead TTF futures returns. Engineered data pipelines
-for GIE storage/LNG, ENTSO-E power, SMARD renewables, Open-Meteo weather, and Yahoo
-TTF/EUA data; constructed no-lookahead seasonal signals; ran FDR-corrected Granger,
-ADF/KPSS stationarity diagnostics, regime, non-linearity, scarcity-risk, spark-spread,
-and walk-forward backtest analysis.
-Current real-only run finds no robust standalone directional alpha, but shows
-statistically significant asymmetric scarcity price impact, cross-country power-market
-transmission across DE/FR/NL/BE/IT, and stronger volatility behaviour in scarcity
-robustness tests. The project explicitly discloses that the composite is storage-led
-rather than equal-factor, and frames physical fundamentals as market-intelligence and
-market-fragility indicators rather than an overfit trading strategy.
-```
-
----
-
 ## License
 
 MIT License. See `LICENSE` for details.
