@@ -1,0 +1,10 @@
+regime,lag_days,f_statistic,p_value,p_value_raw,significant_uncorrected,p_value_fdr,significant
+scarcity,3,0.4898,0.6896,0.6896,False,0.9675,False
+scarcity,5,0.3472,0.8839,0.8839,False,0.9675,False
+scarcity,7,0.2634,0.9675,0.9675,False,0.9675,False
+normal,3,1.9658,0.1173,0.1173,False,0.3519,False
+normal,5,2.8076,0.0158,0.0158,True,0.0711,False
+normal,7,3.1202,0.0029,0.0029,True,0.0261,True
+oversupply,3,0.3103,0.818,0.818,False,0.9675,False
+oversupply,5,0.9356,0.457,0.457,False,0.8226,False
+oversupply,7,1.0312,0.4075,0.4075,False,0.8226,False

@@ -1,0 +1,7 @@
+{
+  "horizon_days": 7,
+  "large_move_quantile": 0.8,
+  "large_move_threshold_pct": 11.3171,
+  "n_observations": 2389,
+  "feature_rule": "top quintile vs bottom quintile"
+}

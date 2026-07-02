@@ -1,0 +1,3 @@
+target,result,best_feature,high_target,low_target,uplift_pct,ratio,p_value,p_value_fdr,test,unit,interpretation
+Next-week realised volatility (7d),positive but weak,scarcity_z,7.9067,7.6062,3.95,1.04,0.349,0.6765,Welch t-test,volatility %,"High scarcity_z days show +4.0% higher next-week realised volatility than low scarcity_z days (raw p=0.3490, FDR p=0.6765); positive but weak."
+Large-move probability (7d),positive but weak,scarcity_z,19.1268,17.0478,2.08,1.122,0.451,0.6765,Fisher exact,probability %,"High scarcity_z days show 19.1% large-move probability vs 17.0% in the low group (raw p=0.4510, FDR p=0.6765); positive but weak."

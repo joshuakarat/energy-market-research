@@ -1,0 +1,5 @@
+period,horizon_days,n_high,n_low,high_vol_pct,low_vol_pct,uplift_pct,ratio,t_statistic,p_value,p_value_raw,significant_uncorrected,interpretation,p_value_fdr,significant
+pre_crisis,7,256,256,6.6702,5.069,31.59,1.316,4.9309,0.0,0.0,True,High scarcity_z days have +31.6% higher next-week realised volatility in pre crisis.,0.0,True
+crisis,7,116,116,14.8312,12.1102,22.47,1.225,3.5256,0.0005,0.0005,True,High scarcity_z days have +22.5% higher next-week realised volatility in crisis.,0.0007,True
+post_crisis,7,110,110,5.8711,6.8162,-13.87,0.861,-2.6167,0.0095,0.0095,True,High scarcity_z days have -13.9% higher next-week realised volatility in post crisis.,0.0095,True
+excluding_crisis,7,366,366,6.4273,5.4778,17.33,1.173,3.6274,0.0003,0.0003,True,High scarcity_z days have +17.3% higher next-week realised volatility in excluding crisis.,0.0006,True

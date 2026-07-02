@@ -1,0 +1,4 @@
+regime,n_days,avg_composite,avg_ttf_return,fwd_7d_corr
+scarcity,327,0.816,0.4212,0.027
+normal,1187,0.295,0.0431,0.05
+oversupply,889,-0.823,-0.121,0.055

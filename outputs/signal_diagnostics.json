@@ -1,0 +1,5 @@
+{
+  "composite_sdi_corr": 0.9975,
+  "storage_weight_pct": 85.0,
+  "interpretation": "Composite is intentionally storage-led; LNG, weather, and renewables are secondary context rather than equal drivers."
+}
