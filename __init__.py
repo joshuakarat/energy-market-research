@@ -1,1 +1,0 @@
-# European Energy Signal System
