@@ -1,0 +1,26 @@
+{
+  "calendar_rows": 2557,
+  "duplicate_dates": 0,
+  "excluded_contaminated_columns": [
+    "wind_onshore",
+    "solar_actual",
+    "wind_actual",
+    "renewable_actual",
+    "wind_forecast",
+    "solar_forecast"
+  ],
+  "first_date": "2018-01-01",
+  "first_market_session": "2018-01-02",
+  "last_date": "2024-12-31",
+  "last_market_session": "2024-12-30",
+  "market_sessions": 1760,
+  "missing_fraction": {
+    "lng_sendout": 0.034024,
+    "storage_pct": 0.0,
+    "ttf_observed": 0.0,
+    "ttf_price": 0.000391,
+    "wx_hdd": 0.0
+  },
+  "nonpositive_ttf_prices": 0,
+  "stored_return_mismatches": 10
+}

@@ -1,0 +1,113 @@
+{
+  "artifacts": {
+    "data_audit.json": {
+      "bytes": 601,
+      "sha256": "ebaa0b6d135e8c0ae54be58a7a6cdf6f498a7357da53374a97b522b6a77b68eb"
+    },
+    "forecast_dataset.parquet": {
+      "bytes": 177273,
+      "sha256": "56e3f5c09e614b413baf0658d5c67443eb280c893845577c1191330d5b30b979"
+    },
+    "forecast_metrics.csv": {
+      "bytes": 2203,
+      "sha256": "ff5a4434722823df35c2e5c9b09718532b4f8ec6298a012205f3a7d175ecb9af"
+    },
+    "headline.json": {
+      "bytes": 1313,
+      "sha256": "b07ddc70e8f860a9010187bbb913af81ad969a8e517daac1439f7d4fafc0dc41"
+    },
+    "latest_model_coefficients.csv": {
+      "bytes": 941,
+      "sha256": "09238cbae596b06356b6b5c686f13091fbae0130cae615dda6ffd82de65dfba6"
+    },
+    "model_comparisons.csv": {
+      "bytes": 1749,
+      "sha256": "438d7237212f6b7dadae431d709658d7c2865df039fc5175459f28738db5b33b"
+    },
+    "research_note.md": {
+      "bytes": 1275,
+      "sha256": "66d564559e1122abe3df95e219ad1d73499809a59f47d16490c2aa55eb885523"
+    },
+    "source_catalog_snapshot.json": {
+      "bytes": 3716,
+      "sha256": "e2bfadf6bcece04646acdbd643a5b38020ac85226e6ba8abc74fb1809c5c75b1"
+    },
+    "strategy_by_year.csv": {
+      "bytes": 463,
+      "sha256": "61828c61d5009893025ad499b564c5caea47e8c53a7c22475aafc13595bbf16e"
+    },
+    "strategy_daily.parquet": {
+      "bytes": 47126,
+      "sha256": "e84bc759db2eeb9637d3c31278cffe1d44618b8cfa10833aa65a4959738c0ca5"
+    },
+    "strategy_metrics.json": {
+      "bytes": 673,
+      "sha256": "22d04888a45cd9f79ddc75eb88364ef751da9ff1b638c9e52ac5e55b0d434c20"
+    },
+    "strategy_sensitivity.csv": {
+      "bytes": 1316,
+      "sha256": "9633b3a16dff280828f5ead11d0568b62206d43a69154f7f6a4c91ebbee75400"
+    },
+    "trade_ledger.csv": {
+      "bytes": 17553,
+      "sha256": "cd437fee5d78226a45f6549bf71229332d2a1f19df45836ed4926e3bb8820ef6"
+    },
+    "walk_forward_forecasts.parquet": {
+      "bytes": 56853,
+      "sha256": "cebd9da29bb799a1ec06802382ef11eb639b12352d797975ac63459cd13fa3ae"
+    }
+  },
+  "configuration": {
+    "annualisation_sessions": 252,
+    "bootstrap_block_length": 10,
+    "bootstrap_samples": 2000,
+    "crisis_end": "2023-03-31",
+    "crisis_start": "2021-09-01",
+    "horizon_sessions": 5,
+    "inner_cv_splits": 4,
+    "min_train_sessions": 504,
+    "physical_release_lag_days": 2,
+    "purge_sessions": 5,
+    "random_seed": 20260802,
+    "refit_every_sessions": 21,
+    "ridge_alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "rolling_z_window_days": 30,
+    "seasonal_half_window_days": 15,
+    "seasonal_min_observations": 30,
+    "seasonal_years": 5,
+    "slippage_bps": 2.0,
+    "strategy_max_leverage": 1.0,
+    "strategy_target_daily_vol": 0.01,
+    "strategy_threshold_z": 1.0,
+    "transaction_cost_bps": 5.0
+  },
+  "configuration_sha256": "04a9d7a75540ff2a2f5dbc79529e0471871b7b63b2b4ad479077708adbab30b7",
+  "environment": {
+    "packages": {
+      "numpy": "2.5.1",
+      "pandas": "3.0.5",
+      "pyarrow": "24.0.0",
+      "scikit-learn": "1.9.0",
+      "scipy": "1.18.0",
+      "statsmodels": "0.14.6"
+    },
+    "platform": "Linux-6.12.13-x86_64-with-glibc2.39",
+    "python": "3.12.13"
+  },
+  "generated_at_utc": "2026-08-02T10:35:40.734661+00:00",
+  "git_revision": "286a55ffc9386e3d0327e09a9df42323e5fab97d",
+  "git_working_tree_dirty": true,
+  "input": {
+    "path": "data/raw/research_snapshot.parquet",
+    "sha256": "003718fcdd349e9a6a1e09a2ff1b3b20690eb57daa1ae25646b39bd1bc9a59f5"
+  },
+  "run_id": "960e1c7e60e6",
+  "schema_version": 1,
+  "source_tree_sha256": "ef76d4ead260dfbfa7d304b535a5cdbc4c49f8210221483c23f6c1654d3ca08e"
+}

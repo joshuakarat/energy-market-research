@@ -1,0 +1,16 @@
+model,feature,standardised_coefficient,alpha,train_end,n_train
+har,log_rv_1,0.05239562077,0.01,2024-12-13,1308
+har,log_rv_5,0.5023696276,0.01,2024-12-13,1308
+har,log_rv_22,0.2313712098,0.01,2024-12-13,1308
+har_storage,log_rv_1,0.04560718877,0.01,2024-12-13,1308
+har_storage,log_rv_5,0.4983936071,0.01,2024-12-13,1308
+har_storage,log_rv_22,0.2021302502,0.01,2024-12-13,1308
+har_storage,storage_scarcity_z,0.1383904483,0.01,2024-12-13,1308
+har_storage,withdrawal_pressure_z,-0.07209779049,0.01,2024-12-13,1308
+har_physical,log_rv_1,0.04178308707,0.01,2024-12-13,1308
+har_physical,log_rv_5,0.4900357613,0.01,2024-12-13,1308
+har_physical,log_rv_22,0.2131315378,0.01,2024-12-13,1308
+har_physical,storage_scarcity_z,0.1325832851,0.01,2024-12-13,1308
+har_physical,withdrawal_pressure_z,-0.06131744589,0.01,2024-12-13,1308
+har_physical,lng_shortfall_z,0.0716170587,0.01,2024-12-13,1308
+har_physical,hdd_anomaly_z,-0.02944612106,0.01,2024-12-13,1308

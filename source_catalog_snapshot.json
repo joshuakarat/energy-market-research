@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "snapshot_cutoff": "2024-12-31",
+  "snapshot_status": "historical_research_snapshot",
+  "sources": [
+    {
+      "fields": [
+        "storage_pct"
+      ],
+      "id": "gie_agsi",
+      "model_eligible": true,
+      "observation_clock": "gas day",
+      "product": "AGSI+",
+      "provider": "Gas Infrastructure Europe",
+      "publication": "previous gas day is published in evening CET; two calendar days are used conservatively in research joins",
+      "units": {
+        "storage_pct": "fraction of working gas capacity"
+      },
+      "url": "https://agsi.gie.eu/"
+    },
+    {
+      "fields": [
+        "lng_sendout"
+      ],
+      "id": "gie_alsi",
+      "model_eligible": true,
+      "observation_clock": "gas day",
+      "product": "ALSI",
+      "provider": "Gas Infrastructure Europe",
+      "publication": "lagged by two calendar days in research joins",
+      "units": {
+        "lng_sendout": "GWh/day as delivered by source snapshot"
+      },
+      "url": "https://alsi.gie.eu/"
+    },
+    {
+      "fields": [
+        "wx_temperature",
+        "wx_wind_speed",
+        "wx_hdd"
+      ],
+      "id": "open_meteo",
+      "model_eligible": true,
+      "observation_clock": "calendar day actual",
+      "product": "Historical Weather API",
+      "provider": "Open-Meteo",
+      "publication": "actual observations are lagged by two calendar days in research joins",
+      "units": {
+        "wx_hdd": "degree-days",
+        "wx_temperature": "degrees Celsius",
+        "wx_wind_speed": "m/s"
+      },
+      "url": "https://open-meteo.com/en/docs/historical-weather-api"
+    },
+    {
+      "caveat": "TTF=F is a vendor continuous/front-month proxy rather than a contract-level roll-adjusted futures history; CO2.L is an ETC rather than an EUA futures contract",
+      "fields": [
+        "ttf_price",
+        "carbon_price",
+        "ttf_observed",
+        "carbon_observed"
+      ],
+      "id": "yahoo_market_proxies",
+      "model_eligible": true,
+      "observation_clock": "exchange session close",
+      "product": "TTF=F and CO2.L public market proxies",
+      "provider": "Yahoo Finance",
+      "publication": "observed sessions only; no weekend fill is used in research returns",
+      "units": {
+        "carbon_price": "provider quote; physical EUA ETC proxy",
+        "ttf_price": "EUR/MWh front-month proxy"
+      },
+      "url": "https://finance.yahoo.com/"
+    },
+    {
+      "fields": [
+        "price_DE_entsoe",
+        "price_FR",
+        "price_NL",
+        "price_BE",
+        "price_IT"
+      ],
+      "id": "entsoe",
+      "model_eligible": false,
+      "observation_clock": "day-ahead delivery day",
+      "product": "Transparency Platform",
+      "provider": "ENTSO-E",
+      "publication": "context only in this saved study",
+      "units": {
+        "power_price": "EUR/MWh"
+      },
+      "url": "https://transparency.entsoe.eu/"
+    },
+    {
+      "caveat": "legacy snapshot renewable columns used incorrect filter IDs and are explicitly excluded; corrected adapter IDs are 4067 onshore wind, 1225 offshore wind, 4068 solar, 123/3791/125 forecasts and 5097 combined forecast",
+      "fields": [
+        "day-ahead price",
+        "actual renewable generation",
+        "day-ahead renewable forecast",
+        "gas generation"
+      ],
+      "id": "smard",
+      "model_eligible": false,
+      "observation_clock": "delivery day",
+      "product": "SMARD",
+      "provider": "Bundesnetzagentur",
+      "publication": "day-ahead forecasts are submitted at 18:00 for the following day",
+      "units": {
+        "generation": "MWh per interval/daily source aggregate",
+        "price": "EUR/MWh"
+      },
+      "url": "https://www.smard.de/"
+    }
+  ]
+}
