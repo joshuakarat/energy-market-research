@@ -1,7 +1,0 @@
-target,feature,n_high,n_low,high_feature_mean,low_feature_mean,high_target,low_target,uplift_pct,ratio,p_value,p_value_raw,significant_uncorrected,test,rank_corr,rank_corr_p_value,p_value_fdr,significant
-next_week_realised_volatility,scarcity_z,481,481,1.9838,-2.2078,7.9067,7.6062,3.95,1.04,0.349,0.349,False,Welch t-test,0.0074,0.7164,0.6765,False
-large_move_probability,scarcity_z,481,481,1.9838,-2.2078,19.1268,17.0478,2.08,1.122,0.451,0.451,False,Fisher exact,,,0.6765,False
-next_week_realised_volatility,scarcity_z_change_7d,478,478,0.3769,-0.4624,7.7672,10.8088,-28.14,0.719,0.0,0.0,True,Welch t-test,-0.1342,0.0,0.0,True
-large_move_probability,scarcity_z_change_7d,478,478,0.3769,-0.4624,15.6904,24.477,-8.79,0.641,0.0009,0.0009,True,Fisher exact,,,0.0027,True
-next_week_realised_volatility,withdrawal_pressure_7d,503,503,1.298,-1.2594,8.1582,8.1126,0.56,1.006,0.8993,0.8993,False,Welch t-test,0.0188,0.3468,0.8993,False
-large_move_probability,withdrawal_pressure_7d,503,503,1.298,-1.2594,17.0974,16.501,0.6,1.036,0.8661,0.8661,False,Fisher exact,,,0.8993,False
