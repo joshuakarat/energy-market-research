@@ -203,12 +203,6 @@ bootstrap draws by default. For a smoke test, pass `--bootstrap-samples 100`.
 │   ├── reporting.py            artifact hashes and run manifest
 │   ├── cli.py                  end-to-end command
 │   └── sources/                strict GIE/SMARD/ENTSO-E/weather/market adapters
-├── data/
-│   ├── raw/research_snapshot.parquet
-│   └── source_catalog.json
-├── docs/
-│   ├── methodology.md
-│   └── model_card.md
 ├── outputs/                    generated evidence bundle
 ├── tests/                      unit, leakage, source-contract and integration tests
 ├── dashboard.py               evidence-first Streamlit dashboard
